@@ -107,3 +107,25 @@ Potential future enhancements include:
 - Historical price trend analysis.
 - Advanced Airflow scheduling and monitoring.
 - Cloud deployment and scalable data processing.
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Amazon Product URLs] --> B[Apache Airflow DAG]
+    B --> C[Selenium WebDriver]
+    C --> D[BeautifulSoup Parser]
+    D --> E[Raw Product Data]
+    E --> F[Pandas Transformation]
+    F --> G[Data Validation]
+    G --> H[PostgreSQL Database]
+
+    H --> I[Products]
+    H --> J[Product Images]
+    H --> K[Price History]
+    B --> L[ETL Run Logs]
+
+    M[Docker Compose] -.-> B
+    M -.-> C
+    M -.-> H
+```
